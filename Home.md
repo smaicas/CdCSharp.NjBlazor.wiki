@@ -52,7 +52,6 @@ Explore the available features and examples:
 ### 📋 Forms & Controls
 - 🖋️ [Forms](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms)
     - [Input Text](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-InputText)
-    - [Input Text Area](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-TextArea)
     - [Input Dropdown](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-Dropdown)
     - [Input Checkbox](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-Checkbox)
     - [Input Radio](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-RadioButton)

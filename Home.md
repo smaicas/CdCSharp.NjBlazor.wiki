@@ -1,6 +1,6 @@
 # 🌟 Welcome to the **NJ Blazor Wiki**! 🎨
 
-Welcome to the official documentation hub for **NJ Blazor**, the modern component library for Blazor developers. Here, you'll find everything you need.
+Welcome to the official documentation hub for **NJ Blazor**, the modern component library 🎗️[Made for developers](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Made-for-developers). Here, you'll find everything you need.
 
 ---
 
@@ -24,6 +24,7 @@ Welcome to the official documentation hub for **NJ Blazor**, the modern componen
 Explore the available features and examples:
 
 ### 🧰 Core Components
+- 🍁 [CSS Variables](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/CSS-Variables)
 - 🌑 [Theme Mode](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Theme-Mode)
 - 🌍 [Localization](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Localization)
 - 🎨 [Icon List](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Icon-List)
@@ -32,14 +33,17 @@ Explore the available features and examples:
 
 ### 🖌️ Layout Components
 - 📦 [Containers](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Containers)
-- 📐 [Grid](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Grid)
+    - [Fit Content](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Containers-FitContent)
+    - [Input Control](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Containers-InputControl)
+    - [Shadow Box](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Containers-ShadowBox)
+    - [Stack](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Containers-Stack)
+    - [Grid](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Containers-Grid)
 - ⏳ [Spinner](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Spinner)
 - 📑 [Tabs](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Tabs)
-- 🗂️ [Stack](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Stack)
 - 🌲 [Tree](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Tree)
 - 📊 [Table](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Table)
 
-### 🔥 Advanced Features
+### 🔥 Other Features
 - 📝 [Code Highlight](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Code-Highlight)
 - 🚚 [Draggable](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Draggable)
 - 📄 [Markdown Renderer](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Markdown-Renderer)
@@ -47,12 +51,32 @@ Explore the available features and examples:
 
 ### 📋 Forms & Controls
 - 🖋️ [Forms](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms)
-- 🎛️ [Controls](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Controls)
+    - [Input Text](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-InputText)
+    - [Input Text Area](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-TextArea)
+    - [Input Dropdown](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-Dropdown)
+    - [Input Checkbox](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-Checkbox)
+    - [Input Radio](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-RadioButton)
+    - [Input Date/Time](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-DateTime)
+    - [Input Color](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-InputColor)
+    - [Input Number](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-InputNumber)
+    - [Input Range](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-InputRange)
+    - [Input File](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Forms-InputFile)
+- 🎛️ [Buttons](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Buttons)
+    - [Text Button](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Buttons-TextButton)
+    - [Link Button](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Buttons-LinkButton)
+    - [Action Button](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Buttons-ActionButton)
+    - [Activable Text Button](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Buttons-ActivableTextButton)
+- 🔍 [Search](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Search)
+- 🚥 [Meter](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Meter)
 
 ### 🎵 Media Components
 - 🎬 [Media](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Media)
 - 🔊 [Audio](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Audio)
+    - [Recorder](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Audio-Recorder)
 
+### How to
+- 🧣[Extend Nj Blazor Components](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Extend-NjBlazor-Components)
+- 🧣[Customize](https://github.com/smaicas/CdCSharp.NjBlazor/wiki/Customize)
 ---
 
 ## 🚀 Get Started

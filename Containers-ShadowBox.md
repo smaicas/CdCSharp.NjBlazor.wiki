@@ -14,6 +14,8 @@ Define parameters **BlurRadius, Color, Inset, OffsetX, OffsetY, SpreadRadius** o
 
 ```razor
 
+<h2>NjShadowBox</h2>
+
 <NjShadowBox>@Loc["Content"]</NjShadowBox>
 
 ```
